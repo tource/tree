@@ -1,0 +1,2 @@
+.clip-current-source{display:flex;flex-direction:column;gap:5px;background:#29252b;color:#fff8ed;padding:16px;margin-bottom:13px}.clip-current-source span{color:#e3a793;font:700 10px Consolas,monospace;letter-spacing:.14em}.clip-current-source strong{font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.clip-current-source small{font-size:11px;color:#cbbdb7}
+@media(max-width:600px){.clip-canvas-wrap{height:300px;min-height:0}}
